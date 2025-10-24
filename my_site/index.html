@@ -1,0 +1,64 @@
+<!doctype html>
+
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Сайты за $10 — заказ через Telegram</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#38bdf8;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, Roboto, Arial, sans-serif;background:linear-gradient(180deg,var(--bg),#071024);color:#e6eef8;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+    .card{width:100%;max-width:880px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7dd3fc);display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263a}
+    h1{margin:0;font-size:24px}
+    p.lead{margin:10px 0 20px;color:var(--muted)}
+    .price{display:inline-block;background:rgba(255,255,255,0.04);padding:10px 14px;border-radius:10px;font-weight:700}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .feat{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+    .btn{padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:10px}
+    .btn-primary{background:var(--accent);color:#04263a}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.06);color:inherit;background:transparent}
+    footer{margin-top:18px;color:var(--muted);font-size:14px}
+    .tg-hint{background:rgba(255,255,255,0.02);padding:10px;border-radius:10px;display:inline-block}
+    @media (max-width:520px){h1{font-size:20px}.logo{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <header>
+      <div class="logo">S</div>
+      <div>
+        <h1>Делаю сайты — $10 за проект</h1>
+        <p class="lead">Нужен простой сайт-визитка или лендинг? Я соберу его быстро и недорого.</p>
+      </div>
+    </header><div style="margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+  <div class="price">Цена: $10</div>
+  <div class="tg-hint">Пишите в Telegram: <strong id="tgHandle">@Html_cods_15</strong></div>
+</div>
+
+<div class="features">
+  <div class="feat">Адаптивная верстка — сайт корректно смотрится на телефоне</div>
+  <div class="feat">Быстрая сборка — готовый сайт за 1–3 дня</div>
+  <div class="feat">Хостинг — помогу опубликовать на GitHub Pages/Netlify</div>
+  <div class="feat">Простые правки — изменения включены</div>
+</div>
+
+<div class="cta">
+  <a class="btn btn-primary" id="openChat" href="https://t.me/Html_cods_15">Написать в Telegram</a>
+  <a class="btn btn-ghost" id="exampleBtn" href="#">Посмотреть пример</a>
+</div>
+
+<footer>
+  <div>Если нужна дополнительная информация — пишите в Telegram.</div>
+</footer>
+
+  </div>  <script>
+    document.getElementById('exampleBtn').addEventListener('click', (e)=>{
+      e.preventDefault();
+      alert('Пример: простой лендинг с секцией "О проекте" и формой контакта (включено в заказ).');
+    });
+  </script></body>
+</html>
